@@ -1,0 +1,11 @@
+"""
+Signaling app configuration.
+"""
+
+from django.apps import AppConfig
+
+
+class SignalingConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'apps.signaling'
+    verbose_name = 'WebRTC Signaling'

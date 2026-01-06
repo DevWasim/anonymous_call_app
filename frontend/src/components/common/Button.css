@@ -1,0 +1,21 @@
+.btn-loading {
+    position: relative;
+    color: transparent !important;
+}
+
+.btn-loading .spinner {
+    position: absolute;
+    width: 20px;
+    height: 20px;
+}
+
+.btn-icon-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-icon-wrapper svg {
+    width: 20px;
+    height: 20px;
+}

@@ -1,0 +1,135 @@
+.chat-controls {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-4) var(--spacing-6);
+    background: var(--color-bg-card);
+    border-top: 1px solid var(--color-border);
+    border-radius: 0 0 var(--radius-xl) var(--radius-xl);
+}
+
+.controls-group {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-3);
+}
+
+.controls-center {
+    flex: 1;
+    justify-content: center;
+}
+
+.controls-right {
+    justify-content: flex-end;
+}
+
+.control-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--spacing-2);
+    padding: var(--spacing-3);
+    border: none;
+    border-radius: var(--radius-full);
+    background: var(--color-bg-tertiary);
+    color: var(--color-text-primary);
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.control-btn svg {
+    width: 22px;
+    height: 22px;
+}
+
+.control-btn:hover:not(:disabled) {
+    background: var(--color-bg-hover);
+    transform: scale(1.05);
+}
+
+.control-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.control-btn.active {
+    background: var(--color-accent-soft);
+    color: var(--color-accent-primary);
+}
+
+.control-btn.muted {
+    background: var(--color-danger-soft);
+    color: var(--color-danger);
+}
+
+.skip-btn {
+    padding: var(--spacing-3) var(--spacing-5);
+    border-radius: var(--radius-lg);
+    background: var(--color-accent-gradient);
+    color: white;
+    font-weight: 500;
+}
+
+.skip-btn:hover:not(:disabled) {
+    box-shadow: var(--shadow-glow);
+}
+
+.disconnect-btn {
+    width: 56px;
+    height: 56px;
+    background: var(--color-danger);
+    color: white;
+}
+
+.disconnect-btn:hover {
+    background: #dc2626;
+    transform: scale(1.05);
+}
+
+.disconnect-btn svg {
+    width: 26px;
+    height: 26px;
+}
+
+.report-btn {
+    background: transparent;
+    color: var(--color-text-tertiary);
+}
+
+.report-btn:hover:not(:disabled) {
+    background: var(--color-warning-soft);
+    color: var(--color-warning);
+}
+
+@media (max-width: 640px) {
+    .chat-controls {
+        padding: var(--spacing-3) var(--spacing-4);
+    }
+
+    .controls-group {
+        gap: var(--spacing-2);
+    }
+
+    .control-btn {
+        padding: var(--spacing-2);
+    }
+
+    .control-btn svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .skip-btn {
+        padding: var(--spacing-2) var(--spacing-3);
+        font-size: var(--font-size-sm);
+    }
+
+    .skip-btn span {
+        display: none;
+    }
+
+    .disconnect-btn {
+        width: 48px;
+        height: 48px;
+    }
+}
